@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Policy Search AI</string>
+    <string name="app_header_title">POLICY SEARCH AI</string>
+    <string name="app_header_subtitle">Hospital Policy Evidence Retrieval</string>
+    <string name="upload_section_title">Policy Documents</string>
+    <string name="upload_pdfs_button">Upload Policy PDFs</string>
+    <string name="load_sample_policies_button">Load Sample Policies</string>
+    <string name="clear_policies_button">Clear All</string>
+    <string name="search_section_title">Search Hospital Policies</string>
+    <string name="search_hint">Ask a policy question (e.g., central line care, blood transfusion)…</string>
+    <string name="search_button">Search Policies</string>
+    <string name="example_questions_label">Example Questions</string>
+    <string name="example_q_1">What is the ICU procedure for central line care?</string>
+    <string name="example_q_2">What are the documented criteria for blood transfusion?</string>
+    <string name="example_q_3">What does the policy say about ventilator-associated pneumonia prevention?</string>
+    <string name="no_evidence_message">No supporting evidence was found in the uploaded policies. Please consult the original policy or the responsible department.</string>
+    <string name="view_evidence_page">View Evidence Page</string>
+    <string name="download_evidence_image">Save Evidence PNG</string>
+    <string name="evidence_viewer_title">Original Evidence Page</string>
+    <string name="evidence_close">Close</string>
+    <string name="privacy_notice_title">Privacy, OCR &amp; Security Notice</string>
+    <string name="privacy_notice_summary">100% On-Device Retrieval • No External AI or Network Uploads</string>
+    <string name="privacy_notice_body">• Evidence-Only Retrieval: Answers come exclusively from your uploaded policy PDFs. No internet search, external AI APIs, or pretrained medical assumptions are used.\n• Privacy &amp; No Tracking: Documents stay strictly inside the local app runtime. No patient data, analytics, or telemetry are collected.\n• Scanned PDFs (OCR Limitation): Text extraction requires machine-readable text layers. Scanned image-only PDFs require OCR before upload and are clearly flagged.\n• Hospital Deployment: Public or unmanaged deployments are not secure by default. Confidential hospital policies require device encryption, authentication, authorization, secure storage, and hospital IT approval.</string>
+    <string name="policy_title_label">Policy Title</string>
+    <string name="edit_title_cd">Edit policy title</string>
+    <string name="remove_policy_cd">Remove policy</string>
+    <string name="empty_library_title">No Hospital Policies Loaded</string>
+    <string name="empty_library_body">Tap "Upload Policy PDFs" to select one or more hospital policy PDF files from this device. Processing stays 100% local.</string>
+    <string name="empty_search_prompt">Enter a natural-language question or select an example question above to retrieve matching policy pages.</string>
+</resources>
